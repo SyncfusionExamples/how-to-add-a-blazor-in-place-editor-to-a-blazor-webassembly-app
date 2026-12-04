@@ -8,11 +8,11 @@ A quick start Blazor project that shows how to add the Syncfusion Blazor In-Plac
 
 ## Prerequisites
 
-* Visual Studio 2026 or later, with the .NET 10 SDK
+* Visual Studio 2022
 
 ## How to run the project
 
 * Checkout this repository in your local disk.
-* Open the solution file using the Visual Studio.
+* Open the solution file using the Visual Studio 2022.
 * Restore the NuGet packages by rebuilding the solution.
 * Run the project.
